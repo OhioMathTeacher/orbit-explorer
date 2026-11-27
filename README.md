@@ -143,4 +143,4 @@ Developed by the Technology Educator Alliance for research on critical AI litera
 
 ## License
 
-MIT License - Free to use for educational purposes
+PolyForm Noncommercial License 1.0.0: free for noncommercial use, including teaching and research. Commercial use is not licensed. See [`LICENSE`](LICENSE) for the terms and for earlier versions.
